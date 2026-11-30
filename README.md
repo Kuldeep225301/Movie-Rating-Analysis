@@ -3,7 +3,6 @@
 **Dataset:** `movies.csv` (532 raw rows → 495 clean rows, 10 columns)  
 **Tools:** Python, Pandas, NumPy, Matplotlib
 
-> **Note:** This analysis uses a **synthetic (generated) dataset** created for practice and data analysis demonstrations. It is not real IMDb data, and director names are fictional—findings describe this dataset rather than real-world movie industry facts.
 
 ---
 
